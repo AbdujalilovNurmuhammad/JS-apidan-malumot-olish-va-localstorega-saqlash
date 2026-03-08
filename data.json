@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "iPhone 15 Pro",
+    "price": "1200$",
+    "description": "Eng so'nggi modeldagi kuchli smartfon.",
+    "image": "https://vscell.com.br/wp-content/uploads/2023/10/iphone-15-pro-finish-select-202309-6-1-1024x1024.webp"
+  },
+  {
+    "id": 2,
+    "name": "MacBook Air M2",
+    "price": "1100$",
+    "description": "Yengil va juda tez ishlaydigan noutbuk.",
+    "image": "https://itpoint.uz/wp-content/uploads/2022/10/macbook-air-m2-midnight.jpg"
+  },
+  {
+    "id": 3,
+    "name": "AirPods Pro 2",
+    "price": "250$",
+    "description": "Shovqinni zo'r pasaytiruvchi quloqchinlar.",
+    "image": "https://openshop.uz/uploads/products/photos/202210/V98vM6p7VzFvP7uY.jpg"
+  }
+]
